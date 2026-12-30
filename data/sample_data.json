@@ -1,0 +1,26 @@
+{
+    "libros": [
+        {
+            "titulo": "1984",
+            "autor": "George Orwell",
+            "anio": 1949,
+            "editor": "Secker & Warburg"
+        },
+        {
+            "titulo": "Dune",
+            "autor": "Frank Herbert",
+            "anio": 1965,
+            "editor": "Chilton Books"
+        }
+    ],
+    "editores": [
+        {
+            "nombre": "Secker & Warburg",
+            "pais": "Reino Unido"
+        },
+        {
+            "nombre": "Chilton Books",
+            "pais": "EE.UU."
+        }
+    ]
+}
